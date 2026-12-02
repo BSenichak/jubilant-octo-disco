@@ -1,0 +1,9 @@
+@use "../base/mixins" as m;
+
+.footer {
+  text-align: center;
+  background-color: black;
+  padding: 1rem;
+  color: white;
+  @include m.soft_shadow($y: -5px);
+}

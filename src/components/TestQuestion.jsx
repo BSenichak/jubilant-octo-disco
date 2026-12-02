@@ -1,9 +1,10 @@
 import React, { Component } from "react";
+import style from "../styles/components/TestQuestion.module.scss"
 
 export default class TestQuestion extends Component {
     render() {
         return (
-            <div className="question">
+            <div className={style.question}>
                 <h2>
                     Question #{this.props.questionId}: {this.props.questionText}
                 </h2>
